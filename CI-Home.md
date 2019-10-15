@@ -28,7 +28,7 @@ Currently, all CI-based projects are Python-based and thus not compiled, so the 
 
 The [Travis CI](https://docs.travis-ci.com/) Continuous Integration platform is used for automated builds.  Each commit to one of the GitHub repositories mentioned above starts a build which is followed by a suite of unit tests. The user is notified of the result so they may commit a fix if necessary.
 
-The Travis build script for each project is in a (hidden) dot file called `.travis.yml`. For **TranQL**, this file is located at [NCATS-Tangerine/tranql/.travis.yml](https://github.com/NCATS-Tangerine/tranql/.travis.yml). The **BioNames** and **Onto** `.travis.yml` file is located at [NCATS-Tangerine/reasoner-tools/.travis.yml](https://github.com/NCATS-Tangerine/reasoner-tools/.travis.yml).
+The Travis build script for each project is in a (hidden) dot file called `.travis.yml`. For **TranQL**, this file is located at [NCATS-Tangerine/tranql/.travis.yml](https://github.com/NCATS-Tangerine/tranql/). The **BioNames** and **Onto** `.travis.yml` file is located at [NCATS-Tangerine/reasoner-tools/.travis.yml](https://github.com/NCATS-Tangerine/reasoner-tools/).
 
 ***
 
@@ -37,9 +37,9 @@ The Travis build script for each project is in a (hidden) dot file called `.trav
 
 Project containers are kept in the DockerHub registry in the renciorg organization.  There are repositories set up under the renciorg organization for each project.
 
-Project containers are built from scripts. Build scripts for **BioNames**, **Onto**, and **TranQL** are kept in the GitHub container repository: [NCATS-Tangerine/green-compose](https://NCATS-Tangerine/green-compose).
+Project containers are built from scripts. Build scripts for **BioNames**, **Onto**, and **TranQL** are kept in the GitHub container repository: [NCATS-Tangerine/green-compose](https://github.com/NCATS-Tangerine/green-compose).
 
-The build command is `comp`. It is available at [NCATS-Tangerine/green-compose/bin/comp](https://github.com/NCATS-Tangerine/green-compose/bin/comp). The `comp` command is used to build a project's container, to push it to DockerHub, and can be also be used to run a container. In addition, it can also be used to build and push multiple projects at once. 
+The build command is `comp`. It is available at /bin/comp in [NCATS-Tangerine/green-compose/bin/comp](https://github.com/NCATS-Tangerine/green-compose). The `comp` command is used to build a project's container, to push it to DockerHub, and can be also be used to run a container. In addition, it can also be used to build and push multiple projects at once. 
 
 While the automated builds build on a remote server, the manual build builds a docker container in your local directory. The local container can then be run normally using Docker commands (for more information, see the `[docker run](https://docs.docker.com/engine/reference/commandline/run/)` command).
 
