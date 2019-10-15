@@ -41,7 +41,7 @@ Project containers are built from scripts. Build scripts for **BioNames**, **Ont
 
 The build command is `comp`. It is available at /bin/comp in [NCATS-Tangerine/green-compose/bin/comp](https://github.com/NCATS-Tangerine/green-compose). The `comp` command is used to build a project's container, to push it to DockerHub, and can be also be used to run a container. In addition, it can also be used to build and push multiple projects at once. 
 
-While the automated builds build on a remote server, the manual build builds a docker container in your local directory. The local container can then be run normally using Docker commands (for more information, see the `[docker run](https://docs.docker.com/engine/reference/commandline/run/)` command).
+While the automated builds build on a remote server, the manual build builds a docker container in your local directory. The local container can then be run normally using Docker commands (for more information, see the [docker run](https://docs.docker.com/engine/reference/commandline/run/) command).
 
 Note that the latest version of each project is always available on DockerHub. It can be downloaded and run without having to build it or download code from GitHub, again, using `docker run`.
 
@@ -49,6 +49,7 @@ Note that the latest version of each project is always available on DockerHub. I
 
 
 ## Testing
+Testing is an integral part of Continuous Integration. It starts with the build and continues with unit, system, and uptime testing on the deployed software. This determines the sanity of code submissions based on their freedom from regression issues and pass rate on new tests created along with the development of new code. As noted below, code coverage is also run following unit tests to determine how thoroughly the code has been tested.
 
 ### Unit Tests
 
@@ -56,7 +57,19 @@ Note that the latest version of each project is always available on DockerHub. I
 
 ### Uptime Tests
 
-## Code Coverage
 
+***
+
+## Code Coverage
+Code coverage is being implemented as part of the CI process. Currently it is in place for the TranQL project and runs after the tests following every Travis build. The code coverage tool in use is [coveralls](https://coveralls.io/), which is free for open source use. It will be implemented shortly on the remaining projects.
+
+***
 
 ## Documentation
+The latest practical documentation for editing and running the projects is in the README.md file associated with each project.  It is always stored in the top level directory of the project's GitHub repository.
+
+CI documentation will be kept in this wiki.
+
+There is historical documentation, as well as an overview and a user manual for TranQL (aka Translator) at [https://researchsoftwareinstitute.github.io/data-translator/](https://researchsoftwareinstitute.github.io/data-translator/), as well as the Reasoners that it uses.
+
+***
