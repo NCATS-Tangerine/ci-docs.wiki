@@ -54,7 +54,7 @@ Testing is an integral part of Continuous Integration. It starts with the build 
 ### Unit Tests
 White box unit tests have been written in [Pytest](https://docs.pytest.org/en/latest/) for **BioNames**, **Onto**, and **TranQL**. 
 
-These tests run after every commit which successfully builds. To the extent possible, each method or function is exercised by at least one corresponding test function which exercises the full code of that function.
+These tests run after every commit which successfully builds in Travis-CI. To the extent possible, each method or function is exercised by at least one corresponding test function which exercises the full code of that function. They may also be executed manually, as detailed on the [README.md](https://github.com/NCATS-Tangerine/reasoner-tools) page in the repo.
  
 ### System and Availability Tests
 [Jenkins](https://jenkins.io/) and [Behave](https://behave.readthedocs.io/en/latest/) are used to automate testing the availability of production TranQL and it's Reasoners, which include [ROBOKOP](https://robokop.renci.org/), [ICEES](https://icees.renci.org/apidocs/), [RTX](https://rtx.ncats.io/), and [Indigo](https://indigo.ncats.io/).
@@ -68,7 +68,7 @@ Because these tests flow from the **TranQL** API to its backplane to the Reasone
 ***
 
 ## Code Coverage
-The CI process includes code coverage. It is already in place for the **TranQL** project and runs after the unit tests following every Travis build. The build invokes [coveralls](https://coveralls.io/), which is free code coverage tool for open source users. It will be implemented shortly on the two remaining projects.
+The CI process includes code coverage, which automatically follows the unit testing phase. It runs automatically after the unit tests following every Travis build. It uses **pytest** and/or **coverage** and then posts the results to [coveralls](https://coveralls.io/), which is free code coverage tool for open source users.
 
 ***
 
